@@ -5,7 +5,7 @@
 
 ```markdown
 # MISSION BRIEFING: OPENCODE v2 SWARM COORDINATOR
-**Target Repository**: `/home/john/Projects/GDevelop-Unlocked`
+**Target Repository**: `Heretek-AI/GDevelop-Unlocked` (repository root)
 **Configuration Profile**: `~/.config/opencode/opencode.jsonc` (`coordinator` mode, `subagent_depth: 10`)
 **Architecture Specification**: `docs/PERFECT_AI_IMPLEMENTATION_PLAN.md`
 **Prior Tier Findings**: `.opencode/research_findings.json`

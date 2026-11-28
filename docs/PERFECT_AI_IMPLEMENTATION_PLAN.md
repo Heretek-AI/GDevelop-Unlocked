@@ -3,7 +3,7 @@
 
 - **Document Version**: `2.0.0-PROD`
 - **Target Repository**: `GDevelop-Unlocked`
-- **Upstream Baseline Source**: `/home/john/Projects/GDevelop-Unlocked/review/GDevelop` (`8301cdcaa48b496f48a28a6e3a56fa833eaeddff`)
+- **Upstream Baseline Source**: `review/GDevelop` (repo-relative pinned clone of `4ian/GDevelop`; `8301cdcaa48b496f48a28a6e3a56fa833eaeddff`)
 - **Remote Target Branch**: Upstream `master` (`07ef49d038f6cab0d7d9314fc7de5c7254d57625`)
 - **Verification Directive**: Zero Mocked Data; True End-to-End (E2E) Live Process & Wire Verification.
 - **Test Suite Status**: **258 / 258 passing tests** across 73 test suites (`node --test`).
@@ -175,7 +175,7 @@ npm test
 
 ## 3. Native Model Context Protocol (MCP) Server Specification
 
-The native MCP server is implemented in [`packages/opencode-provider/mcp-server.mjs`](file:///home/john/Projects/GDevelop-Unlocked/packages/opencode-provider/mcp-server.mjs) conforming to MCP Protocol Version `2024-11-05` over Stdio JSON-RPC 2.0.
+The native MCP server is implemented in [`packages/opencode-provider/mcp-server.mjs`](../packages/opencode-provider/mcp-server.mjs) conforming to MCP Protocol Version `2024-11-05` over Stdio JSON-RPC 2.0.
 
 ### 3.1 Tools Catalog & Contract Matrix
 
