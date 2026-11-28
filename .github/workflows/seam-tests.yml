@@ -30,6 +30,16 @@ jobs:
         run: |
           git clone --no-checkout https://github.com/4ian/GDevelop review/GDevelop
           git -C review/GDevelop checkout 8301cdcaa48b496f48a28a6e3a56fa833eaeddff
+      # tests/integration/opencode-skills.test.mjs runs `semgrep scan` over packages/
+      # with .opencode/semgrep/gdevelop-rules.yaml. Without the binary that gate
+      # fails with ENOENT instead of scanning, so install the pinned version in an
+      # isolated venv (Ubuntu 24.04 refuses --user installs via PEP 668).
+      - name: Install semgrep (zero-egress AST gate)
+        run: |
+          python3 -m venv "$RUNNER_TEMP/semgrep-venv"
+          "$RUNNER_TEMP/semgrep-venv/bin/pip" install --quiet --disable-pip-version-check "semgrep==1.166.0"
+          echo "$RUNNER_TEMP/semgrep-venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/semgrep-venv/bin/semgrep" --version
       - name: Run full suite (seams + patcher + launcher + tier-2 + web)
         run: npm test
       - name: Patcher gate (seams + patch inventory)
