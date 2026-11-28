@@ -13,4 +13,4 @@ permissions:
 
 jobs:
   hygiene:
-    uses: Heretek-AI/.github/.github/workflows/hygiene.yml@8d22f62f11936b3ae00bcb6a98b0fcb88419bc76 # main
+    uses: Heretek-AI/.github/.github/workflows/hygiene.yml@a7d24561f53c55b2b10dc377af69638bd4d05244 # main
