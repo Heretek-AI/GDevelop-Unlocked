@@ -11,4 +11,4 @@ reviews:
     enabled: true
     drafts: false
     ignore_title_keywords:
-      - "org-sync"
+      - "chore(org-sync)"
