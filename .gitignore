@@ -10,3 +10,6 @@ coverage/
 .env
 # Transient ticket worktrees + worktree lock file (see AGENTS.md worktree law).
 .worktrees/
+
+# Local Claude Code overrides (never synced by fleet-sync)
+.claude/settings.local.json
